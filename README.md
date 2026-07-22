@@ -58,7 +58,7 @@ const ansh = {
 
 ### 🎨 Frontend
 <br/>
-<img src="https://skillicons.dev/icons?i=react,vite,tailwind,nextjs" />
+<img src="https://skillicons.dev/icons?i=react,vite,tailwind,nextjs,vercel" />
 
 </td>
 
@@ -70,7 +70,7 @@ const ansh = {
 
 ### 🛠️ Tools
 <br/>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,figma,postman,npm,vercel" />
+<img src="https://skillicons.dev/icons?i=git,github,vscode,figma,postman,npm" />
 
 </td>
 </tr>
