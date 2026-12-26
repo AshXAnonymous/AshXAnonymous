@@ -1,161 +1,47 @@
-<div align="center">
+<img src="./ansh.svg" width="100%" alt="Ansh Verma — Full-stack developer and UI designer" />
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:8A2BE2,100:22D3EE&height=220&section=header&text=Ansh%20Verma&fontSize=60&fontColor=ffffff&fontAlignY=35&desc=B.Tech%20IT%20Student%20%7C%20Full%20Stack%20Developer%20%7C%20AI%20Enthusiast&descAlignY=55&descSize=18&animation=fadeIn" width="100%"/>
+<p align="center">
+  <a href="#selected-work">Selected work</a> ·
+  <a href="#toolkit">Toolkit</a> ·
+  <a href="https://github.com/AshXAnonymous?tab=repositories">Repositories ↗</a>
+</p>
 
-<a href="https://github.com/AshXAnonymous">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2800&pause=900&color=8A2BE2&center=true&vCenter=true&width=700&lines=Full+Stack+Developer;React+%2B+Node.js+%2B+PostgreSQL;Java+%7C+Python+%7C+C;Building+Modern+Web+Applications;AI+Enthusiast+%7C+Always+Learning" alt="Typing SVG"/>
-</a>
+I'm **Ansh**, a B.Tech IT student at Rajkiya Engineering College, Mainpuri, and founder of **TANTRA Developers**. I design interfaces in Figma and build the APIs and databases behind them.
 
-<br/>
+I like working on the parts of a product that users notice immediately, like how quickly a shop opens on mobile or how few taps it takes to log a mood.
 
-<img src="https://komarev.com/ghpvc/?username=AshXAnonymous&label=Profile%20Views&color=8A2BE2&style=flat-square" alt="profile views"/>
+## Selected work
 
-</div>
+### [Vastramaya ↗](https://vastramaya.co.in) · Saree storefront
 
-<br/>
+I built the shopping flow from product discovery through Razorpay checkout, along with an admin dashboard for managing the store.
 
-# 🧭 A Quick Introduction
+**Performance work** · I optimized image delivery and frontend loading. In local Lighthouse tests simulating a first visit on mobile, median Largest Contentful Paint dropped from **27.97s to 4.06s**. The page transferred **362 KB**, down from **9.31 MB**.
 
-I'm **Ansh Verma**, a **B.Tech Information Technology student** passionate about building scalable digital products from idea to deployment.
+`React` `TypeScript` `TanStack Router` `Cloudinary` `Razorpay`
 
-I enjoy creating **full-stack web applications**, exploring **AI-powered solutions**, and continuously improving my problem-solving skills through real-world projects.
+### Mellowins · Wellness app
 
-Currently, I'm focused on mastering modern web technologies while preparing for software engineering opportunities.
+I built a progressive web app where people can track their mood, write journal entries and set personal goals. The profile brings active days, meditation minutes and completed goals together so users can see their progress.
 
-```javascript
-const ansh = {
-  name: "Ansh Verma",
-  username: "AshXAnonymous",
-  role: "B.Tech IT Student",
-  interests: [
-    "Full Stack Development",
-    "Artificial Intelligence",
-    "Backend Engineering",
-    "Open Source"
-  ],
-  currentlyLearning: [
-    "React",
-    "Node.js",
-    "PostgreSQL",
-    "System Design",
-    "Cloud Deployment"
-  ],
-  funFact: "Probably fixing a bug that wasn't there five minutes ago."
-};
-```
+`React` `Vite` `Supabase` `Framer Motion`
 
-<br/>
+## Toolkit
 
-# 🛠️ Tech Stack
+| Area | Tools I use |
+| :--- | :--- |
+| Interface design | Figma, React, Next.js, Tailwind CSS |
+| APIs and data | Node.js, Express, PostgreSQL, Prisma, Supabase |
+| Development and deployment | Git, Postman, Vercel, Render |
+| Languages | JavaScript, TypeScript, Java, Python, C |
 
-<table align="center">
-<tr>
-<td valign="top" width="50%">
+## Currently learning
 
-### 💻 Languages
-<br/>
-<img src="https://skillicons.dev/icons?i=java,python,c,js,html,css" />
+I'm practicing **data structures and algorithms in Java** and studying how database and API design choices affect performance as an application grows.
 
-### 🎨 Frontend
-<br/>
-<img src="https://skillicons.dev/icons?i=react,vite,tailwind,nextjs,vercel" />
+---
 
-</td>
+**Open to software engineering internships and freelance web projects.**
 
-<td valign="top" width="50%">
-
-### ⚙️ Backend & Database
-<br/>
-<img src="https://skillicons.dev/icons?i=nodejs,express,postgres,mongodb,supabase,prisma" />
-
-### 🛠️ Tools
-<br/>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,figma,postman,npm" />
-
-</td>
-</tr>
-</table>
-
-<br/>
-
-# 📊 GitHub Statistics
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=AshXAnonymous&show_icons=true&hide_border=true&theme=tokyonight&count_private=true&bg_color=0D1117&title_color=8A2BE2&icon_color=22D3EE"/>
-
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AshXAnonymous&layout=compact&hide_border=true&theme=tokyonight&bg_color=0D1117&title_color=8A2BE2"/>
-
-</div>
-
-<div align="center">
-
-<img src="https://streak-stats.demolab.com?user=AshXAnonymous&theme=tokyonight&hide_border=true&background=0D1117&ring=8A2BE2&fire=22D3EE"/>
-
-</div>
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=AshXAnonymous&theme=tokyo-night&hide_border=true&bg_color=0D1117&color=22D3EE&line=8A2BE2&point=ffffff" width="95%"/>
-
-</div>
-
-<details>
-
-<summary align="center">🏆 GitHub Trophies</summary>
-
-<br/>
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=AshXAnonymous&theme=tokyonight&no-frame=true&row=1&column=6"/>
-
-</div>
-
-</details>
-
-<br/>
-
-# 🐍 Contribution Snake
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/AshXAnonymous/AshXAnonymous/output/pacman-contribution-graph-dark.svg" width="95%"/>
-
-</div>
-
-<br/>
-
-# 🚀 Current Focus
-
-- 🌐 Building Full Stack Web Applications
-- 🤖 Exploring Artificial Intelligence
-- ⚛️ React & Node.js Development
-- 🗄️ PostgreSQL & Prisma
-- ☁️ Cloud Deployment (Vercel & Render)
-- 📚 Data Structures & Algorithms
-- 💼 Preparing for Software Engineering Internships
-
-<br/>
-
-# 📫 Connect With Me
-
-<div align="center">
-
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AshXAnonymous)
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/YOUR-LINK)
-
-[![Email](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:YOURMAIL@gmail.com)
-
-</div>
-
-<br/>
-
-<div align="center">
-
-### ⭐ "Code. Create. Learn. Repeat."
-
-</div>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:22D3EE,100:8A2BE2&height=100&section=footer" width="100%"/>
+[View my GitHub profile ↗](https://github.com/AshXAnonymous)
+<!-- Add your public LinkedIn and email links here when ready. -->

@@ -1,0 +1,23 @@
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 248" width="960" height="248" role="img" aria-labelledby="title">
+<title id="title">Ansh Verma — Full-stack developer and UI designer</title>
+<defs>
+ <linearGradient id="night" x2="1" y2=".3"><stop stop-color="#0c1021"/><stop offset="1" stop-color="#241947"/></linearGradient>
+ <linearGradient id="ink"><stop stop-color="#bb9aff"/><stop offset="1" stop-color="#51ebff"/></linearGradient>
+ <pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#aea2ff" opacity=".28"/></pattern>
+ <path id="tile" d="M-106 -5L-10 -51Q0 -56 10 -51L106 -5Q116 0 106 5L10 51Q0 56 -10 51L-106 5Q-116 0 -106 -5Z"/>
+</defs>
+<rect width="960" height="248" rx="20" fill="url(#night)"/>
+<rect x="555" y="12" width="390" height="224" fill="url(#dots)"/>
+<g font-family="Arial,Helvetica,sans-serif">
+ <text x="50" y="57" fill="#65e8fc" font-family="monospace" font-size="17" letter-spacing="2">@AshXAnonymous</text>
+ <text x="46" y="139" font-size="78" font-weight="700" letter-spacing="-3" fill="#fafaff">Ansh Verma<tspan fill="#b394ff">.</tspan></text>
+ <text x="50" y="192" font-size="29" fill="#dddaf8">Full-stack developer &amp; UI designer</text>
+</g>
+<g transform="translate(757 84)" stroke-width="2.5">
+ <use xlink:href="#tile" y="80" fill="#123953" stroke="#57eafa"/>
+ <use xlink:href="#tile" y="40" fill="#392e77" stroke="#a693ff"/>
+ <use xlink:href="#tile" fill="#191735" stroke="url(#ink)"/>
+ <path d="M-25 -10L-46 0L-25 10M25 -10L46 0L25 10M10 -17L-10 17" fill="none" stroke="url(#ink)" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+ <path d="M-133 37h-30m15 -15v30M114 -30h22m-11 -11v22" stroke="#b89dff"/>
+</g>
+</svg>
