@@ -1,3 +1,4 @@
+```markdown
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,50:6366F1,100:06B6D4&height=230&section=header&text=Ansh%20Verma&fontSize=60&fontColor=ffffff&fontAlignY=35&desc=Full%20Stack%20Developer%20%7C%20UI%2FUX%20Enthusiast%20%7C%20Builder&descAlignY=56&descSize=17&animation=fadeIn" width="100%" alt="Ansh Verma Banner"/>
@@ -293,7 +294,13 @@ Solving problems and refining my skills.
 
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=AshXAnonymous&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=6" width="100%" alt="GitHub Trophies"/>
+<a href="https://github.com/ryo-ma/github-profile-trophy">
+<img
+  src="https://github-profile-trophy-liard-delta.vercel.app/?username=AshXAnonymous&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=6&margin-w=15"
+  width="100%"
+  alt="Ansh's GitHub Trophies"
+/>
+</a>
 
 </div>
 
@@ -302,9 +309,19 @@ Solving problems and refining my skills.
 <div align="center">
 
 <picture>
-<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AshXAnonymous/AshXAnonymous/output/github-contribution-grid-snake-dark.svg"/>
-<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AshXAnonymous/AshXAnonymous/output/github-contribution-grid-snake.svg"/>
-<img src="https://raw.githubusercontent.com/AshXAnonymous/AshXAnonymous/output/github-contribution-grid-snake.svg" width="95%" alt="GitHub Contribution Snake"/>
+  <source
+    media="(prefers-color-scheme: dark)"
+    srcset="https://raw.githubusercontent.com/AshXAnonymous/AshXAnonymous/output/github-contribution-grid-snake-dark.svg"
+  />
+  <source
+    media="(prefers-color-scheme: light)"
+    srcset="https://raw.githubusercontent.com/AshXAnonymous/AshXAnonymous/output/github-contribution-grid-snake.svg"
+  />
+  <img
+    src="https://raw.githubusercontent.com/AshXAnonymous/AshXAnonymous/output/github-contribution-grid-snake.svg"
+    width="95%"
+    alt="Ansh's GitHub Contribution Snake"
+  />
 </picture>
 
 </div>
@@ -349,3 +366,4 @@ I'm always open to interesting projects, software engineering opportunities, col
 </div>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,50:6366F1,100:7C3AED&height=120&section=footer" width="100%" alt="Footer Banner"/>
+```
