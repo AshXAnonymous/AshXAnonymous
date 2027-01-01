@@ -133,7 +133,7 @@ A premium saree e-commerce platform built through TANTRA Developers, featuring p
 
 ---
 
-### 2. Mellowins — Wellness Application
+### 2. "Hiyori -Wellness Companion"
 
 A wellness-focused progressive web application designed to help users build healthier routines through mood tracking, journaling, meditation and personal goals.
 
